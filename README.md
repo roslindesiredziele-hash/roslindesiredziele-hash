@@ -1,323 +1,86 @@
-# Hi, I'm Desire Roslin Dziele 👋
+# Desire Roslin Dziele
 
-### Computer Science Student | Software Engineering | C++ | Full-Stack Development | Algorithms & Optimization
+### Computer Science Student at the University of Łódź
+**C++ • Data Structures & Algorithms • Software Engineering**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Desire%20Roslin%20Dziele-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/roslindesiredziele/)
-[![GitHub](https://img.shields.io/badge/GitHub-roslindesiredziele--hash-181717?style=flat-square&logo=github)](https://github.com/roslindesiredziele-hash)
+I build software to understand how it works beneath the surface — from memory ownership and data structures in C++ to tested APIs and full-stack applications.
 
----
+My work focuses on **correctness, clear implementation, measurable performance, and maintainable code**. I am currently strengthening my C++ and software engineering portfolio and seeking **2027 internship opportunities**.
 
-## Professional Profile
-
-Computer Science student at the University of Łódź with interests in software engineering, modern C++, optimization, and full-stack development.
-
-Experienced in designing and implementing custom data structures, building full-stack applications, and developing algorithmic solutions with a strong emphasis on correctness, maintainability, testing, and performance.
-
-Practical experience includes modern C++ development, REST API design, automated testing, continuous integration, algorithm benchmarking, and complexity analysis. Currently seeking a Software Engineering internship where strong computer science fundamentals and engineering practices can be applied to real-world systems.
-
-### Current Areas of Focus
-
-- Modern C++
-- Data Structures & Algorithms
-- Software Architecture
-- Full-Stack Development
-- Optimization & Operations Research
-- Automated Testing & CI/CD
+[LinkedIn](https://www.linkedin.com/in/roslindesiredziele/) · [Email](mailto:roslindesiredziele@gmail.com) · [GitHub](https://github.com/roslindesiredziele-hash)
 
 ---
 
-# Technical Skills
+## What I bring
 
-## Languages
+- **C++ foundations:** custom containers, ownership semantics, Rule of Five, data structures, and algorithm implementation.
+- **Algorithmic thinking:** complexity analysis, sorting, tree structures, and experimental benchmarking.
+- **Software engineering:** modular design, REST APIs, database integration, automated tests, and CI.
+- **Full-stack development:** Angular, TypeScript, Express.js, and SQLite.
 
-- C++
-- TypeScript
-- Python
-- SQL
+## Selected projects
 
-## Software Engineering
+### [Custom Linear Containers](https://github.com/roslindesiredziele-hash/Custom-Linear-Containers)
+**C++17 · CMake · Catch2 · CTest · GitHub Actions**
 
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- Design Patterns
-- Complexity Analysis
-- Resource Management (RAII)
-- Move Semantics
-- Test-Driven Development
-- Software Architecture
+Implemented a dynamic array (Vec) and linked list to explore low-level container design and resource management.
 
-## Full-Stack Development
+- Manual dynamic storage and capacity management.
+- Copy and move semantics with Rule of Five.
+- Iterator support and container operations.
+- Automated test suite, CMake build, and CI.
 
-- Angular
-- Express.js
-- REST APIs
-- SQLite
-- Client-Server Architecture
+### [Tree-Museum](https://github.com/roslindesiredziele-hash/Tree-Museum)
+**C++ · Data Structures · Benchmarking**
 
-## Testing & DevOps
+A comparative study of tree structures and their behavior under different input patterns.
 
-- Catch2
-- Vitest
-- Supertest
-- CMake
-- CTest
-- GitHub Actions
-- Continuous Integration
+- Binary search trees, AVL trees, and ternary-tree variants.
+- Invariant-focused testing and reproducible benchmark inputs.
+- Runtime measurements, CSV output, and performance visualizations.
 
-## Tools
-
-- Git
-- GitHub
-- Visual Studio Code
-- Matplotlib
-
----
-
-# Featured Projects
-
-## 🚀 Person Management System
-
-Full-stack CRUD application built with Angular, Express.js, SQLite, and TypeScript.
-
-Designed to explore practical software engineering through RESTful API development, database persistence, automated testing, and client-server architecture.
-
-### Highlights
-
-- RESTful API design
-- SQLite database persistence
-- Type-safe backend development
-- Integration and API testing
-- Faker-generated development data
-- Component-based Angular frontend
-- Modular application architecture
-
-### Technologies
-
-**Angular · Express.js · SQLite · TypeScript · Vitest · Supertest**
-
-🔗 Repository: [Person Management System](https://github.com/roslindesiredziele-hash/person-management-system)
-
----
-
-## 📦 Custom Linear Containers
-
-Collection of custom container implementations developed to explore memory management, data structure design, ownership semantics, and software engineering practices in modern C++.
-
-### Components
-
-#### Vec
-
-Custom dynamic array featuring:
-
-- Dynamic contiguous storage
-- Automatic capacity growth
-- Rule of Five implementation
-- Deep-copy semantics
-- Move semantics
-- Iterator support
-- Search algorithms
-- Reverse and rotation algorithms
-- Amortized O(1) append
-
-#### LinkedList
-
-Custom linked list featuring:
-
-- Head and tail pointers
-- O(1) append
-- O(1) prepend
-- Dynamic resizing
-- Range erase operations
-- Deep-copy semantics
-- Move semantics
-
-### Engineering Highlights
-
-- 59 automated test cases
-- 160 assertions
-- CMake build system
-- GitHub Actions CI
-- Release versioning
-- Catch2 test suite
-- C++17
-
-### Technologies
-
-**C++17 · Catch2 · CMake · CTest · GitHub Actions**
-
-🔗 Repository: [Custom Linear Containers](https://github.com/roslindesiredziele-hash/Custom-Linear-Containers)
-
----
-
-## 📊 Algorithm Benchmarking & Analysis
-
-Collection of projects focused on empirical algorithm analysis, runtime evaluation, benchmarking methodology, and data visualization.
-
-These projects combine theoretical complexity analysis with experimental validation.
-
-### Topics Covered
-
-- Sorting algorithm benchmarking
-- Runtime analysis
-- Pivot-selection strategies
-- Dynamic programming
-- Greedy algorithms
-- Complexity analysis
-- Performance visualization
-
-### Technologies
-
+### [Sorting Benchmark Suite](https://github.com/roslindesiredziele-hash/sorting-benchmark-suite)
 **C++ · Python · Matplotlib**
 
-### Repositories
+An experimental benchmark suite for comparing sorting algorithms across input distributions and sizes.
 
-- [Algorithms Sorting Benchmark](https://github.com/roslindesiredziele-hash/Algorithms-Sorting-Benchmark)
-- [QuickSort Pivot Analysis](https://github.com/roslindesiredziele-hash/quicksort-pivot-analysis)
+- Random, sorted, reversed, nearly sorted, and duplicate-heavy inputs.
+- Correctness checks that verify both ordering and preservation of elements.
+- Repeated measurements, controlled execution order, and plotted results.
 
----
+### [Kanban Board](https://github.com/roslindesiredziele-hash/Kanban-Board)
+**Angular · TypeScript · Express.js · SQLite**
 
-## 💳 Credit Card Record Matching
+A full-stack task-management application developed as a university project.
 
-Algorithm-focused project exploring alternative approaches for matching and processing large credit-card datasets.
+- Backend CRUD for users, projects, and project memberships.
+- Transactional project creation with automatic owner membership.
+- API validation and tests for important error cases.
 
-The project emphasizes empirical performance analysis and compares the practical behavior of different sorting-based strategies.
+### [Person Management System](https://github.com/roslindesiredziele-hash/person-management-system)
+**Angular · TypeScript · Express.js · SQLite · Vitest · Supertest**
 
-### Highlights
-
-- Merge Sort implementation
-- Counting Sort implementation
-- Runtime benchmarking
-- Comparative performance analysis
-- Complexity evaluation
-- Experimental methodology
-
-### Technologies
-
-**C++ · Python · Matplotlib**
-
-🔗 Repository: [Credit Card Record Matching](https://github.com/roslindesiredziele-hash/credit-card-record-matching)
+A full-stack CRUD application focused on REST API design, persistence, and automated testing.
 
 ---
 
-# Additional Projects
+## Technical toolkit
 
-## 🪙 Weighted Coin Change DP
+| Area | Technologies and concepts |
+|---|---|
+| Languages | C++, TypeScript, Python, SQL |
+| C++ & CS | OOP, data structures, algorithms, RAII, copy/move semantics, complexity analysis |
+| Backend & databases | Node.js, Express.js, REST APIs, SQLite |
+| Frontend | Angular |
+| Testing & build | Catch2, CTest, Vitest, Supertest, CMake |
+| Workflow | Git, GitHub Actions, CI, Matplotlib |
 
-Dynamic Programming implementation solving the weighted coin change problem using efficient state transition and subproblem optimization techniques.
+## Current direction
 
-**Technologies:** C++
+I am deepening my knowledge of **modern C++, systems-oriented software development, and software design** while building projects that I can test, explain, and defend.
 
-🔗 Repository: [Weighted Coin Change DP](https://github.com/roslindesiredziele-hash/Weighted-Coin-Change-DP)
-
----
-
-## 📅 Greedy Interval Scheduling
-
-Implementation and analysis of interval scheduling algorithms using classic greedy strategies and complexity evaluation.
-
-**Technologies:** C++
-
-🔗 Repository: [Greedy Interval Scheduling](https://github.com/roslindesiredziele-hash/Greedy-Interval-Scheduling)
+**Interested in:** C++ development, software engineering, algorithms, and systems-oriented internships.
 
 ---
 
-## 🧩 Language Evolution Simulator
-
-Object-oriented simulation project exploring abstraction, inheritance, polymorphism, and virtual dispatch.
-
-Designed to demonstrate core OOP concepts through a larger software model.
-
-**TechnologiesMake
-
-🔗 Repository: [Language Evolution Simulator](https://github.com/roslindesiredziele-hash/Language-Evolution-Simulator)
-
----
-
-# Projects in Development
-
-## 📋 Kanban Board
-
-Task management platform currently under development using Angular, TypeScript, Express.js, and SQLite.
-
-The project is intended to explore frontend state management, backend API design, authentication, and full-stack application architecture.
-
-### Planned Features
-
-- Boards
-- Columns
-- Tasks
-- Drag-and-drop workflows
-- State management
-- User authentication
-- REST API integration
-
-### Technologies
-
-**Angular · Express.js · SQLite · TypeScript**
-
----
-
-## 🚚 CVRPTW
-
-Long-term optimization project focused on the Capacitated Vehicle Routing Problem with Time Windows (CVRPTW).
-
-The repository is intended to evolve into the technical foundation for a future bachelor's thesis in routing, scheduling, and combinatorial optimization.
-
-### Planned Focus Areas
-
-- Vehicle Routing
-- Time-Window Constraints
-- Capacity Constraints
-- Route Optimization
-- Metaheuristics
-- Performance Evaluation
-- Benchmark Instance Analysis
-
-### Technologies
-
-**C++ · Optimization Algorithms**
-
-🔗 Repository: [CVRPTW](https://github.com/roslindesiredziele-hash/cvrptw)
-
----
-
-# What I'm Learning
-
-- Advanced C++
-- Generic Programming
-- Software Architecture
-- Design Patterns
-- Angular Ecosystem
-- Backend Development
-- Optimization Algorithms
-- Routing & Scheduling Problems
-
----
-
-# Current Goals
-
-- Secure a Software Engineering internship
-- Contribute to larger software projects
-- Strengthen backend and systems programming skills
-- Develop CVRPTW into a thesis-scale optimization system
-- Continue building production-quality software
-
----
-
-# Contact
-
-💼 LinkedIn
-
-[DESIRE ROSLIN DZIELE](https://www.linkedin.com/in/roslindesiredziele/)
-
-📧 Email
-
-**roslindesiredziele@gmail.com**
-
-💻 GitHub
-
-[github.com/roslindesiredziele-hash](https://github.com/roslindesiredziele-hash)
-
----
-
-> *"Understanding how software works internally is the best way to build software that lasts."*
+*I value code that is correct, understandable, testable, and backed by evidence.*
