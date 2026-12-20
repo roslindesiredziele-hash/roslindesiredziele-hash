@@ -1,9 +1,9 @@
-# Desire Roslin Dziele
+# Désiré Roslin Dziele
 
 ### Computer Science Student at the University of Łódź
 **C++ • Data Structures & Algorithms • Software Engineering**
 
-I build software to understand how it works beneath the surface — from memory ownership and data structures in C++ to tested APIs and full-stack applications.
+I build software to understand how it works beneath the surface; from memory ownership and data structures in C++ to tested APIs and full-stack applications.
 
 My work focuses on **correctness, clear implementation, measurable performance, and maintainable code**. I am currently strengthening my C++ and software engineering portfolio and seeking **2027 internship opportunities**.
 
