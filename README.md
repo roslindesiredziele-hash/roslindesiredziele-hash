@@ -3,7 +3,7 @@
 ### Computer Science Student at the University of Łódź
 **C++ • Data Structures & Algorithms • Software Engineering**
 
-I build software to understand how it works beneath the surface; from memory ownership and data structures in C++ to tested APIs and full-stack applications.
+I enjoy understanding how software works internally because that knowledge helps me make better engineering decisions and build reliable, efficient software. My projects range from C++ data structures and memory ownership to tested APIs and full-stack applications.
 
 My work focuses on **correctness, clear implementation, measurable performance, and maintainable code**. I am currently strengthening my C++ and software engineering portfolio and seeking **2027 internship opportunities**.
 
@@ -88,11 +88,25 @@ An early prototype for a planned bachelor's thesis on the Capacitated Vehicle Ro
 | Testing & build | Catch2, CTest, Vitest, Supertest, CMake |
 | Workflow | Git, GitHub Actions, CI, Matplotlib |
 
+## How I approach engineering
+
+I approach software as something to **understand, test, explain, and trust**, not merely execute.
+
+1. Understand the problem and identify the mechanisms that shape its behaviour.
+2. Implement one manageable part.
+3. Test its behaviour and investigate unexpected results.
+4. Measure performance where it matters.
+5. Improve the solution using evidence, while keeping the overall objective in view.
+
+I value correctness, clear implementation decisions, reproducibility, and software that solves practical problems.
+
 ## Current direction
 
-I am deepening my knowledge of **modern C++, systems-oriented software development, and software design** while building projects that I can test, explain, and defend.
+I want to build reliable, efficient and useful software. I am interested in how internal mechanisms—memory management, data structures, runtime behaviour and interactions between components—influence correctness, performance and maintainability.
 
-**Interested in:** C++ development, software engineering, algorithms, and systems-oriented internships.
+I am continuing to deepen my C++ and software engineering foundations. Systems-oriented development, Linux and networking, embedded software, compilers and performance engineering are areas I want to explore further, not specialisations I am claiming already.
+
+**Interested in:** C++ development, algorithms and data structures, software reliability, performance, backend development, and practical software engineering internships.
 
 ---
 
