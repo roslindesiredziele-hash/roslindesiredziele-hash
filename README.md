@@ -18,51 +18,64 @@ My work focuses on **correctness, clear implementation, measurable performance, 
 - **Software engineering:** modular design, REST APIs, database integration, automated tests, and CI.
 - **Full-stack development:** Angular, TypeScript, Express.js, and SQLite.
 
-## Selected projects
+## Finished projects
 
 ### [Custom Linear Containers](https://github.com/roslindesiredziele-hash/Custom-Linear-Containers)
 **C++17 · CMake · Catch2 · CTest · GitHub Actions**
 
-Implemented a dynamic array (Vec) and linked list to explore low-level container design and resource management.
+Implemented a dynamic array (`Vec`) and singly linked list, focusing on resource ownership and container behavior.
 
-- Manual dynamic storage and capacity management.
-- Copy and move semantics with Rule of Five.
-- Iterator support and container operations.
-- Automated test suite, CMake build, and CI.
+- Rule of Five, deep-copy and move semantics, custom iterators, and container operations.
+- 59 automated test cases and 160 assertions.
+- CMake/CTest workflow and CI on Ubuntu and Windows.
 
 ### [Tree-Museum](https://github.com/roslindesiredziele-hash/Tree-Museum)
-**C++ · Data Structures · Benchmarking**
+**C++17 · Data Structures · Benchmarking**
 
-A comparative study of tree structures and their behavior under different input patterns.
+A comparative implementation and study of tree structures.
 
 - Binary search trees, AVL trees, and ternary-tree variants.
-- Invariant-focused testing and reproducible benchmark inputs.
-- Runtime measurements, CSV output, and performance visualizations.
+- Invariant-focused tests, including AVL insertion rotation cases.
+- Reproducible benchmark inputs, CSV results, and comparisons with `std::set`.
 
 ### [Sorting Benchmark Suite](https://github.com/roslindesiredziele-hash/sorting-benchmark-suite)
-**C++ · Python · Matplotlib**
+**C++17 · Python · Matplotlib · CMake**
 
-An experimental benchmark suite for comparing sorting algorithms across input distributions and sizes.
+A benchmark suite comparing sorting algorithms across input distributions and sizes.
 
 - Random, sorted, reversed, nearly sorted, and duplicate-heavy inputs.
-- Correctness checks that verify both ordering and preservation of elements.
-- Repeated measurements, controlled execution order, and plotted results.
+- Correctness checks that verify sorted output and preservation of elements.
+- Controlled benchmark execution and statistical summaries.
 
-### [Kanban Board](https://github.com/roslindesiredziele-hash/Kanban-Board)
-**Angular · TypeScript · Express.js · SQLite**
+### [Credit Card Record Matching](https://github.com/roslindesiredziele-hash/credit-card-record-matching)
+**C++17 · Algorithms · Catch2 · CMake**
 
-A full-stack task-management application developed as a university project.
+Reconstructs records from two partial data dumps and compares merge-sort and counting-sort approaches.
 
-- Backend CRUD for users, projects, and project memberships.
-- Transactional project creation with automatic owner membership.
-- API validation and tests for important error cases.
+- Tests for matching behavior, duplicate keys, empty input, and missing data.
+- Benchmark preflight verifies that both algorithms produce equivalent results.
+- The course-provided dataset is not included in the public repository.
 
 ### [Person Management System](https://github.com/roslindesiredziele-hash/person-management-system)
 **Angular · TypeScript · Express.js · SQLite · Vitest · Supertest**
 
 A full-stack CRUD application focused on REST API design, persistence, and automated testing.
 
----
+- Angular interface with create, search, pagination, edit, and delete workflows.
+- Express API backed by SQLite.
+- Backend and frontend tests integrated into CI.
+
+## In progress
+
+### [Kanban Board](https://github.com/roslindesiredziele-hash/Kanban-Board)
+**TypeScript · Express.js · SQLite**
+
+The current work is the foundational backend: user, project, and project-membership models and CRUD APIs, with transactional project creation and automatic owner membership. Task management, authentication, authorization, automated API tests, and the Angular frontend are not implemented yet.
+
+### [CVRPTW](https://github.com/roslindesiredziele-hash/cvrptw)
+**C++ · Operations Research**
+
+An early prototype for a planned bachelor's thesis on the Capacitated Vehicle Routing Problem with Time Windows. The solver and benchmark work are still planned.
 
 ## Technical toolkit
 
