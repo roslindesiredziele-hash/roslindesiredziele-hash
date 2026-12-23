@@ -1,7 +1,7 @@
 # Désiré Roslin Dziele
 
 ### C++ Software Engineering Student
-**C++17 · Algorithms & Data Structures · Testing & Benchmarking**
+**C++17, Algorithms & Data Structures | Testing & Benchmarking | Summer 2027 Internships**
 
 I’m a Computer Science student at the University of Łódź, building my software engineering foundations through projects in C++, algorithms, data structures, and application development.
 
