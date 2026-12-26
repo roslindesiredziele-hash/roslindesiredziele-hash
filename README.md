@@ -48,7 +48,7 @@ The cards below mirror the project previews on my portfolio. Each image links to
     <td>
       <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree Museum</a></h3>
       <p><strong>C++17 · Data Structures · CMake · Benchmarking</strong></p>
-      <p>Implemented BST, AVL and random/balanced ternary-tree variants and compared selected operations with <code>std::set</code>.</p>
+      <p>Implemented binary search trees, AVL trees and ternary trees, with experiments comparing selected operations and tree height against <code>std::set</code>.</p>
       <ul>
         <li>Rule of Five ownership and AVL rotations.</li>
         <li>Structural invariant checks and reproducible benchmark configurations.</li>
@@ -103,7 +103,7 @@ The cards below mirror the project previews on my portfolio. Each image links to
       <ul>
         <li>Registration, login, signed Bearer tokens, password hashing and rate limiting.</li>
         <li>People/pet CRUD, filtering, sorting, pagination and responsive Angular views.</li>
-        <li>Transactional legacy-data migration; backend and frontend CI passed on 26 December 2026.</li>
+        <li>Transactional legacy-data migration; local verification on 26 December 2026: 33 backend tests and 30 frontend tests passed, and both builds succeeded.</li>
       </ul>
       <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage.</em></p>
     </td>
