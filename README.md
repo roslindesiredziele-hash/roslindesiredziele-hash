@@ -92,20 +92,20 @@ The cards below mirror the project previews on my portfolio. Each image links to
   </tr>
   <tr>
     <td width="48%">
-      <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">
+      <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">
         <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/person-management-system.svg" alt="Person Management System project preview" width="100%">
       </a>
     </td>
     <td>
-      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System · upgrade branch</a></h3>
+      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">Person Management System</a></h3>
       <p><strong>Angular · TypeScript · Express.js · better-sqlite3 · Vitest · Supertest</strong></p>
-      <p>Full-stack people and pet management application with public reads and authenticated writes.</p>
+      <p>Full-stack people and pet management application with public reads and authenticated writes, now on the default master branch.</p>
       <ul>
         <li>Registration, login, signed Bearer tokens, password hashing and rate limiting.</li>
         <li>People/pet CRUD, filtering, sorting, pagination and responsive Angular views.</li>
-        <li>Transactional legacy-data migration; CI verification on 26 December 2026: 43 backend tests across 8 files and 32 frontend tests across 8 files passed; both builds succeeded.</li>
+        <li>Transactional legacy-data migration; locally verified on 26 December 2026: 43 backend tests across 8 files and 32 frontend tests across 8 files passed; both builds succeeded.</li>
       </ul>
-      <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage.</em></p>
+      <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage; rate limiting is in-memory.</em></p>
     </td>
   </tr>
 </table>
