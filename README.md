@@ -103,7 +103,7 @@ The cards below mirror the project previews on my portfolio. Each image links to
       <ul>
         <li>Registration, login, signed Bearer tokens, password hashing and rate limiting.</li>
         <li>People/pet CRUD, filtering, sorting, pagination and responsive Angular views.</li>
-        <li>Transactional legacy-data migration; CI verification on 26 December 2026: 42 backend tests across 8 files and 32 frontend tests across 8 files passed; both builds succeeded.</li>
+        <li>Transactional legacy-data migration; CI verification on 26 December 2026: 43 backend tests across 8 files and 32 frontend tests across 8 files passed; both builds succeeded.</li>
       </ul>
       <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage.</em></p>
     </td>
