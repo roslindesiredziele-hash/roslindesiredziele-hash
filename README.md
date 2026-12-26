@@ -7,7 +7,7 @@ I’m a Computer Science student at the University of Łódź, building software
 
 I’m interested in understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable. My project work has involved resource ownership, copy and move semantics, algorithmic complexity, automated testing and reproducible benchmarking.
 
-I have also developed a full-stack application with Angular, TypeScript, Express.js and SQLite. I value correctness, clear explanations and understanding the trade-offs behind a solution.
+I have also developed a full-stack application with Angular, TypeScript, Express.js and better-sqlite3. I value correctness, clear explanations and understanding the trade-offs behind a solution.
 
 **Current direction:** C++ software development, systems-oriented engineering, algorithms and performance measurement. Linux systems, embedded software and performance engineering are areas I want to explore further—not specialisations I claim already.
 
@@ -98,12 +98,12 @@ The cards below mirror the project previews on my portfolio. Each image links to
     </td>
     <td>
       <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System · upgrade branch</a></h3>
-      <p><strong>Angular · TypeScript · Express.js · SQLite · Vitest · Supertest</strong></p>
+      <p><strong>Angular · TypeScript · Express.js · better-sqlite3 · Vitest · Supertest</strong></p>
       <p>Full-stack people and pet management application with public reads and authenticated writes.</p>
       <ul>
         <li>Registration, login, signed Bearer tokens, password hashing and rate limiting.</li>
         <li>People/pet CRUD, filtering, sorting, pagination and responsive Angular views.</li>
-        <li>Transactional legacy-data migration; local verification on 26 December 2026: 33 backend tests and 30 frontend tests passed, and both builds succeeded.</li>
+        <li>Transactional legacy-data migration; CI verification on 26 December 2026: 42 backend tests across 8 files and 32 frontend tests across 8 files passed; both builds succeeded.</li>
       </ul>
       <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage.</em></p>
     </td>
