@@ -1,74 +1,114 @@
 # Désiré Roslin Dziele
 
 ### C++ Software Engineering Student
-**C++17, Algorithms & Data Structures | Testing & Benchmarking | Summer 2027 Internships**
+**C++17 · Algorithms & Data Structures · Testing & Benchmarking · Summer 2027 Internships**
 
-I’m a Computer Science student at the University of Łódź, building my software engineering foundations through projects in C++, algorithms, data structures, and application development.
+I’m a Computer Science student at the University of Łódź, building software engineering foundations through projects in C++, algorithms, data structures and application development.
 
-What interests me most about programming is understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable.
+I’m interested in understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable. My project work has involved resource ownership, copy and move semantics, algorithmic complexity, automated testing and reproducible benchmarking.
 
-Most of my technical work has focused on C++17. I’ve implemented custom linear containers, explored binary search trees and AVL trees, and developed sorting and record-matching projects. These have involved resource ownership, copy and move semantics, algorithmic complexity, automated testing, and reproducible benchmarking.
+I have also developed a full-stack application with Angular, TypeScript, Express.js and SQLite. I value correctness, clear explanations and understanding the trade-offs behind a solution.
 
-I’ve also developed a full-stack application using Angular, TypeScript, Express.js, and SQLite, which has given me experience with REST APIs, database integration, and frontend and backend testing.
+**Current direction:** C++ software development, systems-oriented engineering, algorithms and performance measurement. Linux systems, embedded software and performance engineering are areas I want to explore further—not specialisations I claim already.
 
-My approach is to understand the problem, implement deliberately, test edge cases, measure performance where relevant, and improve based on evidence. I value correctness, clear explanations, and understanding the trade-offs behind a solution.
+**Seeking a paid Summer 2027 software engineering internship**, particularly in C++ or systems-oriented development.
 
-I’m particularly interested in C++ software development, systems-oriented engineering, algorithms, and performance measurement. I’m continuing to develop my foundations in these areas and am seeking a **paid software engineering internship for Summer 2027**.
-
-[LinkedIn](https://www.linkedin.com/in/roslindesiredziele/) · [Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/) · [Email](mailto:roslindesiredziele@gmail.com)
+[Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/roslindesziele/) · [Email](mailto:roslindesiredziele@gmail.com)
 
 ---
 
 ## Selected projects
 
-### [Custom Linear Containers](https://github.com/roslindesiredziele-hash/Custom-Linear-Containers)
-**C++17 · CMake · Catch2 · CTest · GitHub Actions**
+The cards below mirror the project previews on my portfolio. Each image links to the repository; the descriptions focus on implementation evidence and known scope.
 
-Implemented a dynamic array (`Vec`) and a singly linked list, focusing on manual memory management, resource ownership, and container behaviour.
-
-- Rule of Five semantics, deep-copy and move operations, custom iteration, and documented exception-safety guarantees.
-- Operations include searching, reversal, rotation, and range erasure.
-- Automated tests with Catch2, CMake and CTest; CI builds and tests on Ubuntu and Windows.
-
-### [Sorting Benchmark Suite](https://github.com/roslindesiredziele-hash/sorting-benchmark-suite)
-**C++17 · Python · Matplotlib · CMake**
-
-Implemented Bubble, Insertion, Merge, Quick, Heap, and Shell Sort and compared them with `std::sort` across different input distributions.
-
-- Random, sorted, reversed, nearly sorted, and duplicate-heavy inputs.
-- Fixed seeds, warm-up runs, and rotated execution order.
-- CSV output with median and interquartile-range analysis, correctness tests, and CI.
-
-### [Credit Card Record Matching](https://github.com/roslindesiredziele-hash/credit-card-record-matching)
-**C++17 · Algorithms · Catch2 · CMake**
-
-Developed a solution to reconstruct records from two partial datasets, comparing Merge Sort and Counting Sort approaches using a composite key.
-
-- Input validation and tests for matching behaviour, duplicate keys, empty input, and missing data.
-- Benchmark preflight checks that both approaches produce equivalent results.
-- The course-provided dataset is not included in the public repository.
-
-### [Tree Museum](https://github.com/roslindesiredziele-hash/Tree-Museum)
-**C++17 · Data Structures · CMake · Benchmarking**
-
-Implemented and studied binary search trees, AVL trees, and ternary-tree variants.
-
-- Rule of Five ownership, AVL rotations, and structural invariant checks.
-- Reproducible experiments comparing selected operations and tree height with `std::set`.
-- Ternary-tree deletion is not implemented; balanced variants require the complete key set in advance.
-
-### [Person Management System](https://github.com/roslindesiredziele-hash/person-management-system)
-**TypeScript · Angular · Express.js · SQLite · Vitest · Supertest**
-
-Built a full-stack CRUD application with an Angular interface, an Express REST API, and SQLite persistence.
-
-- Create, search, paginate, edit, and delete workflows.
-- Backend integration tests with Vitest and Supertest using in-memory SQLite, plus Angular interaction tests.
-
-## In progress
-
-- [Kanban Board](https://github.com/roslindesiredziele-hash/Kanban-Board) — foundational Express.js and SQLite backend for users, projects, and memberships. Task management, authentication, authorization, automated API tests, and the Angular frontend are not yet implemented.
-- [CVRPTW](https://github.com/roslindesiredziele-hash/cvrptw) — early prototype for a planned bachelor's thesis on the Capacitated Vehicle Routing Problem with Time Windows. The solver and benchmark work are still planned.
+<table>
+  <tr>
+    <td width="48%">
+      <a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">
+        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/custom-linear-containers.svg" alt="Custom Linear Containers project preview" width="100%">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">Custom Linear Containers</a></h3>
+      <p><strong>C++17 · CMake · Catch2 · CTest · GitHub Actions</strong></p>
+      <p>Implemented an integer-based dynamic array (<code>Vec</code>) and singly linked list, focusing on manual memory management and ownership.</p>
+      <ul>
+        <li>Rule of Five, deep-copy and move semantics, exception-safety guarantees.</li>
+        <li>Searching, reversal, rotation, range erasure and custom iteration.</li>
+        <li>78 test cases and 241 assertions; Windows and Ubuntu CI.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="48%">
+      <a href="https://github.com/roslindesiredziele-hash/Tree-Museum">
+        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/tree-museum.svg" alt="Tree Museum project preview" width="100%">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree Museum</a></h3>
+      <p><strong>C++17 · Data Structures · CMake · Benchmarking</strong></p>
+      <p>Implemented BST, AVL and random/balanced ternary-tree variants and compared selected operations with <code>std::set</code>.</p>
+      <ul>
+        <li>Rule of Five ownership and AVL rotations.</li>
+        <li>Structural invariant checks and reproducible benchmark configurations.</li>
+        <li>Ternary-tree deletion is not implemented; balanced construction requires the complete key set.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="48%">
+      <a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">
+        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/sorting-benchmark-suite.svg" alt="Sorting Benchmark Suite project preview" width="100%">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">Sorting Benchmark Suite</a></h3>
+      <p><strong>C++17 · Python · Matplotlib · CMake</strong></p>
+      <p>Compared Bubble, Insertion, Merge, Quick, Heap and Shell Sort against <code>std::sort</code>.</p>
+      <ul>
+        <li>Five input distributions, fixed seeds, warm-ups and rotated execution order.</li>
+        <li>CSV results with medians and interquartile ranges.</li>
+        <li>Correctness tests and CI; full performance runs are kept out of CI.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="48%">
+      <a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">
+        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/credit-card-record-matching.svg" alt="Credit Card Record Matching project preview" width="100%">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">Credit Card Record Matching</a></h3>
+      <p><strong>C++17 · Merge Sort · Counting Sort · CMake</strong></p>
+      <p>Reconstructed records from two partial dumps using a composite expiry-date/PIN key.</p>
+      <ul>
+        <li>Compared Merge Sort with a Counting Sort path over a fixed key range.</li>
+        <li>Validated duplicate keys, input constraints and matching equivalence.</li>
+        <li>Course datasets are not included in the public repository.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="48%">
+      <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">
+        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/person-management-system.svg" alt="Person Management System project preview" width="100%">
+      </a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System · upgrade branch</a></h3>
+      <p><strong>Angular · TypeScript · Express.js · SQLite · Vitest · Supertest</strong></p>
+      <p>Full-stack people and pet management application with public reads and authenticated writes.</p>
+      <ul>
+        <li>Registration, login, signed Bearer tokens, password hashing and rate limiting.</li>
+        <li>People/pet CRUD, filtering, sorting, pagination and responsive Angular views.</li>
+        <li>Transactional legacy-data migration; backend and frontend CI passed on 26 December 2026.</li>
+      </ul>
+      <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage.</em></p>
+    </td>
+  </tr>
+</table>
 
 ## Technical skills
 
@@ -82,10 +122,9 @@ Built a full-stack CRUD application with an Angular interface, an Express REST A
 
 **Understand → Implement → Test → Measure → Improve.**
 
-I aim to understand the problem and its failure modes, make deliberate implementation decisions, test edge cases, and use measurements where they help explain behaviour. I value correctness, reproducibility, clear documentation, and solutions that remain understandable.
+I aim to understand the problem and its failure modes, make deliberate implementation decisions, test edge cases, and use measurements where they help explain behaviour. I value correctness, reproducibility, clear documentation and solutions that remain understandable.
 
-## Current direction
+## In progress
 
-My strongest project evidence is in C++17, algorithms and data structures, testing, and benchmarking. Systems-oriented development, Linux, embedded software, and performance engineering are areas I want to explore further—not specialisations I am claiming already.
-
-*Seeking a paid Summer 2027 software engineering internship, particularly in C++ or systems-oriented development.*
+- [Kanban Board](https://github.com/roslindesiredziele-hash/Kanban-Board) — foundational Express.js and SQLite coursework backend; the MVP and frontend are still in progress.
+- [CVRPTW](https://github.com/roslindesiredziele-hash/cvrptw) — early prototype for a planned bachelor's thesis on vehicle routing with time windows; the solver and benchmark work remain planned.
