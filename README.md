@@ -99,13 +99,13 @@ The cards below mirror the project previews on my portfolio. Each image links to
     <td>
       <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">Person Management System</a></h3>
       <p><strong>Angular · TypeScript · Express.js · better-sqlite3 · Vitest · Supertest</strong></p>
-      <p>Full-stack people and pet management application with public reads and authenticated writes, now on the default master branch.</p>
+      <p>Full-stack people-and-pets management application with account-scoped records, per-record ownership, household roles, care workflows and private document handling.</p>
       <ul>
-        <li>Registration, login, signed Bearer tokens, password hashing and rate limiting.</li>
-        <li>People/pet CRUD, filtering, sorting, pagination and responsive Angular views.</li>
-        <li>Transactional legacy-data migration; locally verified on 26 December 2026: 43 backend tests across 8 files and 32 frontend tests across 8 files passed; both builds succeeded.</li>
+        <li>HttpOnly SameSite session cookies, CSRF protection, optional TOTP MFA and hashed one-time recovery codes.</li>
+        <li>Persistent SQLite-backed authentication rate limiting, security audit events, account export and deletion.</li>
+        <li>Pet household owner/editor/viewer permissions, medication records, care history and private document uploads.</li>
+        <li>Latest successful master CI (1 January 2027): 148 backend tests across 23 files and 50 frontend tests across 15 files passed; backend and frontend builds passed.</li>
       </ul>
-      <p><em>Learning-project limitation: no roles or per-record ownership authorization; browser tokens use localStorage; rate limiting is in-memory.</em></p>
     </td>
   </tr>
 </table>
