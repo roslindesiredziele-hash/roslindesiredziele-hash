@@ -1,130 +1,86 @@
 # Désiré Roslin Dziele
 
-### C++ Software Engineering Student
-**C++17 · Algorithms & Data Structures · Testing & Benchmarking · Summer 2027 Internships**
+**Computer Science B.Sc. student · University of Łódź · C++ / Software Engineering**
 
-I’m a Computer Science student at the University of Łódź, building software engineering foundations through projects in C++, algorithms, data structures and application development.
+[Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/roslindesziele/) · [GitHub](https://github.com/roslindesiredziele-hash)
 
-I’m interested in understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable. My project work has involved resource ownership, copy and move semantics, algorithmic complexity, automated testing and reproducible benchmarking.
+I build and test software with a focus on C++, data structures, algorithms and reliable application development. My projects cover manual resource ownership, tree structures, sorting and benchmarking, record matching, and a full-stack management application.
 
-I have also developed a full-stack application with Angular, TypeScript, Express.js and better-sqlite3. I value correctness, clear explanations and understanding the trade-offs behind a solution.
+I’m interested in C++ software engineering and systems-oriented development. I value readable implementations, explicit trade-offs, automated tests and reproducible experiments. Linux systems programming, concurrency and profiling are areas I’m actively developing—not expertise I claim already.
 
-**Current direction:** C++ software development, systems-oriented engineering, algorithms and performance measurement. Linux systems, embedded software and performance engineering are areas I want to explore further—not specialisations I claim already.
+**Seeking a Summer 2027 software engineering internship**, preferably in C++ or systems-oriented development.
 
-**Seeking a paid Summer 2027 software engineering internship**, particularly in C++ or systems-oriented development.
+## Selected engineering projects
 
-[Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/roslindesiredziele/) · [Email](mailto:roslindesiredziele@gmail.com)
+Projects are ordered by the strength and breadth of the current engineering evidence.
 
----
+### 1. [Person Management System](https://github.com/roslindesiredziele-hash/person-management-system)
+**Angular · TypeScript · Express.js · SQLite · Vitest · Supertest**
 
-## Selected projects
+A full-stack application with account-scoped data and role-aware access.
+- HttpOnly cookie sessions, CSRF protection and optional TOTP MFA.
+- Persistent authentication rate limiting and security audit events.
+- REST API, relational data model, backend/frontend tests and CI.
 
-The cards below mirror the project previews on my portfolio. Each image links to the repository; the descriptions focus on implementation evidence and known scope.
+### 2. [Tree Museum](https://github.com/roslindesiredziele-hash/Tree-Museum)
+**C++17 · Data Structures · CMake · Benchmarking**
 
-<table>
-  <tr>
-    <td width="48%">
-      <a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">
-        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/custom-linear-containers.svg" alt="Custom Linear Containers project preview" width="100%">
-      </a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">Custom Linear Containers</a></h3>
-      <p><strong>C++17 · CMake · Catch2 · CTest · GitHub Actions</strong></p>
-      <p>Implemented an integer-based dynamic array (<code>Vec</code>) and singly linked list, focusing on manual memory management and ownership.</p>
-      <ul>
-        <li>Rule of Five, deep-copy and move semantics, exception-safety guarantees.</li>
-        <li>Searching, reversal, rotation, range erasure and custom iteration.</li>
-        <li>78 test cases and 241 assertions; Windows and Ubuntu CI.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="48%">
-      <a href="https://github.com/roslindesiredziele-hash/Tree-Museum">
-        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/tree-museum.svg" alt="Tree Museum project preview" width="100%">
-      </a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree Museum</a></h3>
-      <p><strong>C++17 · Data Structures · CMake · Benchmarking</strong></p>
-      <p>Implemented binary search trees, AVL trees and ternary trees, with experiments comparing selected operations and tree height against <code>std::set</code>.</p>
-      <ul>
-        <li>Rule of Five ownership and AVL rotations.</li>
-        <li>Structural invariant checks and reproducible benchmark configurations.</li>
-        <li>Ternary-tree deletion is not implemented; balanced construction requires the complete key set.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="48%">
-      <a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">
-        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/sorting-benchmark-suite.svg" alt="Sorting Benchmark Suite project preview" width="100%">
-      </a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">Sorting Benchmark Suite</a></h3>
-      <p><strong>C++17 · Python · Matplotlib · CMake</strong></p>
-      <p>Compared Bubble, Insertion, Merge, Quick, Heap and Shell Sort against <code>std::sort</code>.</p>
-      <ul>
-        <li>Five input distributions, fixed seeds, warm-ups and rotated execution order.</li>
-        <li>CSV results with medians and interquartile ranges.</li>
-        <li>Correctness tests and CI; full performance runs are kept out of CI.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="48%">
-      <a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">
-        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/credit-card-record-matching.svg" alt="Credit Card Record Matching project preview" width="100%">
-      </a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">Credit Card Record Matching</a></h3>
-      <p><strong>C++17 · Merge Sort · Counting Sort · CMake</strong></p>
-      <p>Reconstructed records from two partial dumps using a composite expiry-date/PIN key.</p>
-      <ul>
-        <li>Compared Merge Sort with a Counting Sort path over a fixed key range.</li>
-        <li>Validated duplicate keys, input constraints and matching equivalence.</li>
-        <li>Course datasets are not included in the public repository.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="48%">
-      <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">
-        <img src="https://raw.githubusercontent.com/roslindesiredziele-hash/Portfolio/master/assets/projects/person-management-system.svg" alt="Person Management System project preview" width="100%">
-      </a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">Person Management System</a></h3>
-      <p><strong>Angular · TypeScript · Express.js · better-sqlite3 · Vitest · Supertest</strong></p>
-      <p>Full-stack people-and-pets management application with account-scoped records, per-record ownership, household roles, care workflows and private document handling.</p>
-      <ul>
-        <li>HttpOnly SameSite session cookies, CSRF protection, optional TOTP MFA and hashed one-time recovery codes.</li>
-        <li>Persistent SQLite-backed authentication rate limiting, security audit events, account export and deletion.</li>
-        <li>Pet household owner/editor/viewer permissions, medication records, care history and private document uploads.</li>
-        <li>Latest successful master CI (1 January 2027): 148 backend tests across 23 files and 50 frontend tests across 15 files passed; backend and frontend builds passed.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+Implementation and comparison of a binary search tree, AVL tree, ternary tree and std::set.
+- Raw-pointer ownership with Rule of Five support.
+- AVL rotations and structural invariant checks.
+- Experiments on insertion order, tree height and operation costs.
+
+### 3. [Custom Linear Containers](https://github.com/roslindesiredziele-hash/Custom-Linear-Containers)
+**C++17 · CMake · CTest · Catch2 · GitHub Actions**
+
+Custom dynamic array and singly linked list implementations.
+- Rule of Five, deep-copy and move semantics.
+- Capacity management, iterators and common sequence operations.
+- Tests for edge cases, ownership and exception safety.
+
+### 4. [Sorting Benchmark Suite](https://github.com/roslindesiredziele-hash/sorting-benchmark-suite)
+**C++17 · STL · CMake · Python · Matplotlib**
+
+Compares Bubble, Insertion, Merge, Quick, Heap and Shell Sort with the standard-library sort.
+- Random, sorted, reversed, nearly sorted and duplicate-heavy inputs.
+- Fixed-seed datasets, warm-ups and interleaved timing samples.
+- Median/IQR reporting and correctness checks against the standard-library result.
+
+### 5. [Credit Card Record Matching](https://github.com/roslindesiredziele-hash/credit-card-record-matching)
+**C++17 · Merge Sort · Counting Sort · CSV**
+
+Matches two partial synthetic/coursework record sets using an expiry/PIN composite key.
+- Merge Sort compared with Counting Sort over a bounded key domain.
+- Strict CSV input validation and deterministic synthetic test data.
+- No real card data is included in the public repository.
+
+### 6. [Latin Cube Solver](https://github.com/roslindesiredziele-hash/Latin-Cube-Solver)
+**C++17 · Backtracking · Constraint Validation · CMake**
+
+Generates and solves three-dimensional Latin cubes.
+- Validates pre-filled and completed boards.
+- Backtracking with a minimum-remaining-values cell-selection heuristic.
+- Portable timing and bounded cell masking.
 
 ## Technical skills
 
 - **Languages:** C++17, Python, TypeScript, JavaScript, SQL
-- **C++ and computer science:** object-oriented programming, data structures, algorithms, complexity analysis, RAII, Rule of Five, copy and move semantics, memory and resource ownership
-- **Build and testing:** CMake, CTest, Catch2, Vitest, Supertest, automated testing, GitHub Actions
-- **Application development:** Angular, Express.js, Node.js, REST APIs, SQLite
-- **Other tools:** Git, Linux (WSL), GDB, Matplotlib
+- **C++:** RAII, Rule of Five, copy/move semantics, data structures, algorithms, complexity analysis
+- **Testing/build:** CMake, CTest, Catch2, Vitest, Supertest, GitHub Actions
+- **Application development:** Angular, Express.js, REST APIs, SQLite
+- **Tools:** Git, GitHub, GitLab, GDB, Git Bash, Linux/WSL
 
-## How I approach engineering
+## Engineering approach
 
 **Understand → Implement → Test → Measure → Improve.**
 
-I aim to understand the problem and its failure modes, make deliberate implementation decisions, test edge cases, and use measurements where they help explain behaviour. I value correctness, reproducibility, clear documentation and solutions that remain understandable.
+I aim to make the reasoning behind an implementation visible: what its invariants are, how it handles invalid input and failure, and what the measurements do—and do not—show.
 
-## In progress
+## Education
 
-- [Kanban Board](https://github.com/roslindesiredziele-hash/Kanban-Board) — foundational Express.js and SQLite coursework backend; the MVP and frontend are still in progress.
-- [CVRPTW](https://github.com/roslindesiredziele-hash/cvrptw) — early prototype for a planned bachelor's thesis on vehicle routing with time windows; the solver and benchmark work remain planned.
+**B.Sc. Computer Science (Informatics)** — University of Łódź  
+Expected graduation: 2028 · Full-time programme taught in English
+
+## Current learning focus
+
+Linux tooling and operating-system fundamentals, practical C++ concurrency, networking and profiling.
