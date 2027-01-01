@@ -13,7 +13,7 @@ I have also developed a full-stack application with Angular, TypeScript, Express
 
 **Seeking a paid Summer 2027 software engineering internship**, particularly in C++ or systems-oriented development.
 
-[Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/roslindesziele/) · [Email](mailto:roslindesiredziele@gmail.com)
+[Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/roslindesiredziele/) · [Email](mailto:roslindesiredziele@gmail.com)
 
 ---
 
